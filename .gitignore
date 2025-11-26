@@ -33,10 +33,11 @@ CMakeFiles/
 cmake_install.cmake
 install_manifest.txt
 
-# Output images (optional - uncomment if you don't want to commit processed images)
-# output/*.png
-# output/*.jpg
-# output/*.bmp
+# Input and output folder contents (ignore all files inside, but keep the directories)
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
 
 # OS files
 .DS_Store
