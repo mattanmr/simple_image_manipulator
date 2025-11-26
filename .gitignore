@@ -1,0 +1,49 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+.vs/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Output images (optional - uncomment if you don't want to commit processed images)
+# output/*.png
+# output/*.jpg
+# output/*.bmp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Dependencies (if using package managers)
+vcpkg_installed/
+_deps/
