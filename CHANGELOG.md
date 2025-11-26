@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `run.bat` convenience script for easy execution on Windows
+- `.gitkeep` files to track empty input/output directories
+- Updated `.gitignore` to exclude input/output folder contents while preserving directories
+
 ## [1.0.0] - 2025-11-26
 
 ### Added

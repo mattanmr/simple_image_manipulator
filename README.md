@@ -55,16 +55,34 @@ make
 
 ## Usage
 
+### Quick Start (Windows)
+
 1. Place images in the `input/` folder (PNG, JPG, or BMP format)
-2. Run the executable:
+2. Double-click `run.bat` in the project root, or run from PowerShell:
    ```powershell
-   # From the build directory
-   ./simple_image_manipulator
-   
-   # Or from project root
-   ./build/simple_image_manipulator
+   .\run.bat
    ```
 3. Find processed images in the `output/` folder with `_negative` suffix
+
+### Manual Execution
+
+Run the executable from the project root directory:
+```powershell
+# Windows
+.\build\Release\simple_image_manipulator.exe
+
+# Linux/macOS
+./build/simple_image_manipulator
+```
+
+**Note**: Always run from the project root directory so the program can find the `input/` and `output/` folders.
+
+### Custom Input/Output Directories
+
+You can specify custom directories as command-line arguments:
+```powershell
+.\build\Release\simple_image_manipulator.exe "C:\path\to\input" "C:\path\to\output"
+```
 
 ### Example Output
 
@@ -96,6 +114,7 @@ simple_image_manipulator/
 ├── LICENSE                  # MIT License
 ├── CHANGELOG.md             # Version history
 ├── CONTRIBUTING.md          # Contribution guidelines
+├── run.bat                  # Quick run script (Windows)
 ├── include/                 # Header files
 │   └── image_manipulator/
 │       ├── file_handler.hpp
@@ -144,8 +163,13 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for gu
 
 ## Troubleshooting
 
+### "Input directory does not exist"
+- Run the executable from the project root directory (where `input/` and `output/` folders exist)
+- Use `run.bat` on Windows to automatically run from the correct location
+- Or provide absolute paths as command-line arguments
+
 ### "No images found in input folder"
-- Ensure images are in the `input/` directory relative to the executable
+- Ensure images are in the `input/` directory
 - Check that files have supported extensions (.png, .jpg, .jpeg, .bmp)
 
 ### "Failed to load image"
