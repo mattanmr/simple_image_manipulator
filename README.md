@@ -1,7 +1,5 @@
 # Simple Image Manipulator
 
-A beginner-friendly C++ project that applies color transformations to images. Perfect for learning modern C++ practices including file I/O, image processing, and error handling.
-
 ## Features
 
 - **Multi-Format Support**: Reads and writes PNG, JPG, and BMP images
